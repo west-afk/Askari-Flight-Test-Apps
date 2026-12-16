@@ -2,7 +2,7 @@
 
 **Askari Defense · Flight Test**
 
-The flight test team's home: the weekly log, mission planning, equipment, the library, and flight requests, all tied to Linear. Pick your computer below.
+The flight test team's home: the weekly log, mission planning, equipment, the library, and flight requests, all tied to Linear. Pick your computer or phone below.
 
 ## Windows
 
@@ -24,6 +24,21 @@ The flight test team's home: the weekly log, mission planning, equipment, the li
 
 Prefer a package? [Linux Download (.deb)](https://github.com/west-afk/wargaming-app-releases/releases/latest/download/Flight-Operations-Home-Linux-Download.deb) for Debian and Ubuntu. It needs a manual reinstall for each update.
 
+## Mobile
+
+### [📱 Mobile (iPhone and Android)](https://west-afk.github.io/flight-ops-home/)
+
+Open the link on your phone. It is the same app, with live Linear data and live weather, and it updates itself.
+
+**iPhone:**
+1. Open the link in **Safari** (it has to be Safari).
+2. Tap the **Share** button (the square with an arrow), then **Add to Home Screen**, then **Add**.
+3. Open **Flight Ops** from your home screen. It opens full screen like an app.
+
+**Android:** open the link in Chrome, tap the **⋮** menu, then **Add to Home screen** or **Install app**.
+
+The first time, it asks for a Linear key, the same as the computer app (steps below). Make the key on your phone in Safari, or make a separate one for the phone so you can delete just that key if you lose the phone.
+
 ## First time you open it: connect to Linear
 
 The app asks for a **Linear personal API key**. This is a private password that lets the app read and update Linear as you. You make it yourself, and it takes about a minute. You need access to the Askari Defense workspace first.
@@ -39,7 +54,7 @@ The app asks for a **Linear personal API key**. This is a private password that 
 Good to know:
 - The key is yours alone. Anything the app creates in Linear shows as made by you.
 - Never share it or post it in chat or email. If it leaks, delete it on the same Linear page and make a new one.
-- The app stores it encrypted on your computer. You paste it once, and again only if you click **Sign out** in Settings.
+- The app stores it encrypted on your computer or phone. You paste it once, and again only if you click **Sign out** in Settings.
 - Don't see **Security & access** or **Create key**? Your Linear admin may have restricted API keys. Ask them to allow it.
 
 ## Updates
