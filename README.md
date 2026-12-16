@@ -1,4 +1,6 @@
-# FLIGHT OPERATIONS HOME
+# ASKARI FLIGHT TEST APPS
+
+## Flight Operations Home
 
 **Askari Defense · Flight Test**
 
@@ -6,7 +8,7 @@ The flight test team's home: the weekly log, mission planning, equipment, the li
 
 ## Windows
 
-### [⬇ Windows Download](https://github.com/west-afk/wargaming-app-releases/releases/latest/download/Flight-Operations-Home-Windows-Download.exe)
+### [⬇ Windows Download](https://github.com/west-afk/Askari-Flight-Test-Apps/releases/latest/download/Flight-Operations-Home-Windows-Download.exe)
 
 1. Click the link above and run the file.
 2. Windows may say "Windows protected your PC". Click **More info**, then **Run anyway**.
@@ -14,7 +16,7 @@ The flight test team's home: the weekly log, mission planning, equipment, the li
 
 ## Linux
 
-### [⬇ Linux Download (AppImage, recommended)](https://github.com/west-afk/wargaming-app-releases/releases/latest/download/Flight-Operations-Home-Linux-Download.AppImage)
+### [⬇ Linux Download (AppImage, recommended)](https://github.com/west-afk/Askari-Flight-Test-Apps/releases/latest/download/Flight-Operations-Home-Linux-Download.AppImage)
 
 1. Click the link above.
 2. Make it runnable: right-click the file, choose Properties, then allow executing. Or run `chmod +x Flight-Operations-Home-Linux-Download.AppImage`.
@@ -22,7 +24,7 @@ The flight test team's home: the weekly log, mission planning, equipment, the li
 
 **Pin it to the taskbar:** open the app, go to Settings, and click **Add to menu** under Pin to taskbar. Then find Flight Operations Home in your applications menu, right-click it, and choose Add to favorites or Pin. (If you use the .deb package below, it is already in your applications menu.)
 
-Prefer a package? [Linux Download (.deb)](https://github.com/west-afk/wargaming-app-releases/releases/latest/download/Flight-Operations-Home-Linux-Download.deb) for Debian and Ubuntu. It needs a manual reinstall for each update.
+Prefer a package? [Linux Download (.deb)](https://github.com/west-afk/Askari-Flight-Test-Apps/releases/latest/download/Flight-Operations-Home-Linux-Download.deb) for Debian and Ubuntu. It needs a manual reinstall for each update.
 
 ## Mobile
 
@@ -63,4 +65,4 @@ The app checks for updates on its own and shows "Restart to update" when a new v
 
 **Renamed in 3.2.0:** this app used to be called Flight Test Wargaming Log. If you already have it, the update keeps your saved Linear key and settings.
 
-These links always give the newest version. Older versions are on the [Releases page](https://github.com/west-afk/wargaming-app-releases/releases).
+These links always give the newest version. Older versions are on the [Releases page](https://github.com/west-afk/Askari-Flight-Test-Apps/releases).
